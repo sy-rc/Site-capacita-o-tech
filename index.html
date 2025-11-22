@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capacitação em Tecnologia</title>
+    
+    <!-- CSS otimizado -->
+    <link rel="stylesheet" href="./css/style.css">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+      <!-- SCRIPT CRÍTICO no head para evitar piscada -->
+    <script>
+        // Aplica o tema IMEDIATAMENTE
+        (function() {
+            const temaSalvo = localStorage.getItem('tema-site') || 'claro';
+            document.documentElement.classList.add(temaSalvo === 'escuro' ? 'dark-theme' : 'light-theme');
+            
+            // Marca que o tema foi carregado
+            setTimeout(() => {
+                document.documentElement.classList.add('theme-loaded');
+            }, 100);
+        })();
+    </script>
+
+</head>
+<body>
+    <!-- Header com navbar profissional -->
+    <header>
+    <!-- Container da Chuva -->
+    <div class="chuva-blocos" id="chuva-container"></div>
+
+
+        <!-- Navbar moderna -->
+        <nav class="navbar navbar-expand-lg navbar-glass">
+            <div class="container-fluid">
+                <a class="navbar-brand text-gradient" href="/index.html">
+                    Capacitação em Tecnologia
+                </a>
+
+                <button class="navbar-toggler border-glass" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="text-gradient">▼</span>
+                </button>
+
+                <!-- Menu de navegação -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/index.html"> Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/sobre.html"> Sobre</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/equipe.html"> Equipe</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/metodologia.html"> Metodologia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/resultados.html"> Resultados</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/games.html">Games</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/quiz.html">Quiz</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/contato.html">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+   <!-- Hero Section atualizada -->
+<section class="hero-section glass-section fade-in-up">
+    <div class="hero-content">
+        <h1 class="section-title">⚙️Introdução à Lógica de Programação</h1>
+        <p class="section-subtitle">Capacitando jovens do ensino fundamental através do pensamento computacional</p>
+        
+        <div class="responsive-grid hero-grid">
+            <div class="glass-card hero-card">
+                <h3>🎯 Missão</h3>
+                <p>Desenvolver habilidades de raciocínio lógico e resolução de problemas através da programação visual.</p>
+            </div>
+            <div class="glass-card hero-card">
+                <h3>🚀 Metodologia</h3>
+                <p>Utilizamos o Scratch como ferramenta principal para introduzir conceitos de programação de forma intuitiva.</p>
+            </div>
+            <div class="glass-card hero-card">
+                <h3>💡 Resultados</h3>
+                <p>Estudantes desenvolvem pensamento crítico, criatividade e habilidades essenciais para o século XXI.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Seção de Introdução -->
+        <section class="glass-section fade-in-up">
+            <h2 class="section-title">Sobre o Projeto</h2>
+            <div class="content-text">
+                <p>Quando falamos em preparar cidadãos críticos e criativos, é necessário mais do que simplesmente introduzir dispositivos tecnológicos nas salas de aula. A formação dos professores é crucial nesse processo.</p>
+                
+                <p>No contexto educacional, a lógica de programação é fundamental para o desenvolvimento de habilidades como análise, resolução de problemas e pensamento crítico. O Scratch é uma plataforma de programação visual desenvolvida pelo MIT, que permite aos estudantes criar histórias interativas, jogos e animações de forma simples e intuitiva.</p>
+                
+                <p>Esta ferramenta tem ganhado destaque em várias escolas ao redor do mundo, especialmente por sua capacidade de introduzir conceitos de lógica, resolução de problemas e criatividade de forma acessível, sem exigir grandes recursos tecnológicos.</p>
+            </div>
+        </section>
+
+        <!-- Carrossel de Fotos -->
+        <section class="glass-section fade-in-up">
+            <h2 class="section-title">Nossos Alunos em Ação</h2>
+            
+            <div id="carrosselAlunos" class="carousel slide" data-bs-ride="carousel">
+                <!-- Indicadores -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carrosselAlunos" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carrosselAlunos" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carrosselAlunos" data-bs-slide-to="2"></button>
+                </div>
+                
+                <!-- Slides -->
+                <div class="carousel-inner rounded-lg">
+                    <div class="carousel-item active">
+                        <img src="/img/todos.jpeg" class="d-block w-100" alt="Alunos participando da capacitação">
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <img src="/img/alunos2.jpeg" class="d-block w-100" alt="Alunos programando no Scratch">
+                        
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <img src="/img/apresnt.png" class="d-block w-100" alt="Atividade em grupo">
+                
+                    </div>
+                </div>
+                
+                <!-- Controles -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carrosselAlunos" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carrosselAlunos" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Seção Scratch -->
+        <section class="glass-section fade-in-up">
+            <h2 class="section-title">Por Que Escolhemos o Scratch?</h2>
+            
+            <div class="content-text">
+                <p>O Scratch não é apenas uma ferramenta - é uma linguagem de empoderamento. Através de seus blocos visuais, eliminamos a barreira da sintaxe complexa e focamos no que realmente importa: <strong>desenvolver o raciocínio lógico</strong>, a <strong>criatividade</strong> e a <strong>capacidade de resolver problemas</strong>.</p>
+                
+                <p>No contexto da educação pública, onde muitas vezes o acesso a ferramentas digitais avançadas é limitado, o Scratch se torna uma alternativa valiosa. Ele permite que os alunos experimentem o mundo da programação e da computação, desenvolvendo habilidades essenciais para o século XXI.</p>
+            </div>
+
+            <div class="text-center mt-4">
+                <img src="./img/conceito.png" alt="Conceitos de programação" class="img-fluid rounded-lg shadow-glass" style="max-width: 750px; width: 100%;">
+            </div>
+        </section>
+
+        <!-- Chamada para Ação -->
+        <section class="glass-section text-center fade-in-up">
+            <h2 class="section-title">Pronto para Transformar a Educação?</h2>
+            <p class="section-subtitle">Junte-se a nós nessa jornada de capacitação tecnológica</p>
+            
+            <div class="d-flex gap-3 justify-content-center flex-wrap mt-4">
+                <a href="/pages/sobre.html" class="btn-modern btn-primary">
+                    Saber Mais
+                </a>
+                <a href="/pages/contato.html" class="btn-modern btn-secondary">
+                    Entrar em Contato
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+     <script src="/js/tema.js"></script> 
+    <script src="/js/quiz.js"></script>
+    <script src="/js/gatinho.js"></script>
+    <script src="/js/chuvinha.js"></script>
+
+    <!-- Footer -->
+    <footer class="footer-glass text-center">
+        <p>&copy; 2025 Projeto de Extensão. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

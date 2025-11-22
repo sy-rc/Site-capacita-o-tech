@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Games - Capacitação em Tecnologia</title>
+    
+    <!-- CSS otimizado -->
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+     <!-- SCRIPT CRÍTICO no head para evitar piscada -->
+    <script>
+        // Aplica o tema IMEDIATAMENTE
+        (function() {
+            const temaSalvo = localStorage.getItem('tema-site') || 'claro';
+            document.documentElement.classList.add(temaSalvo === 'escuro' ? 'dark-theme' : 'light-theme');
+            
+            // Marca que o tema foi carregado
+            setTimeout(() => {
+                document.documentElement.classList.add('theme-loaded');
+            }, 100);
+        })();
+    </script>
+
+</head>
+<body>
+
+    <!-- Header com navbar profissional -->
+    <header>
+
+        <!-- Navbar moderna -->
+        <nav class="navbar navbar-expand-lg navbar-glass">
+            <div class="container-fluid">
+                <a class="navbar-brand text-gradient" href="/index.html">
+                    Capacitação em Tecnologia
+                </a>
+
+                <button class="navbar-toggler border-glass" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="text-gradient">▼</span>
+                </button>
+
+                <!-- Menu de navegação -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/index.html">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/sobre.html">Sobre</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/equipe.html">Equipe</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/metodologia.html">Metodologia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/resultados.html">Resultados</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/pages/games.html">Games</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/quiz.html">Quiz</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/contato.html"> Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <!-- Hero Section -->
+        <section class="hero-section glass-section fade-in-up text-center">
+            <h1 class="section-title">👾 Jogos Criados Pelos Alunos</h1>
+            <p class="section-subtitle">Teste os jogos e se divirta!</p>
+        </section>
+
+        <!-- Container dos Cards Lado a Lado -->
+        <section class="glass-section fade-in-up">
+            <div class="responsive-grid">
+                <!-- JOGO 1 - SALVE O SAPO -->
+                <div class="glass-card text-center interactive-element">
+                    <h3>🐸 Salve o Sapo!</h3>
+                    <p>Impeça o fantasma de pegar o sapo Godofredo!</p>
+                    <button class="btn-modern btn-primary mt-3" onclick="abrirJogo('jogoContainer1')">▶️ Jogar Agora</button>
+                </div>
+
+                <!-- JOGO 2 - PINGUE-PONGUE -->
+                <div class="glass-card text-center interactive-element">
+                    <h3>🏓 Footbag!</h3>
+                    <p>Jogue uma partida de Footbag contra o computador!</p>
+                    <button class="btn-modern btn-primary mt-3" onclick="abrirJogo('jogoContainer2')">▶️ Jogar Agora</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Containers dos Iframes -->
+        <div class="containers-iframe">
+            <!-- Container do Jogo 1 -->
+            <div id="jogoContainer1" class="container-jogo glass-section">
+                <iframe src="https://scratch.mit.edu/projects/1238726024/embed" allowtransparency="true" width="100%" height="402" frameborder="0" scrolling="no" allowfullscreen class="iframe-jogo"></iframe>
+                <br>
+                <button class="btn-modern btn-secondary mt-3" onclick="fecharJogo('jogoContainer1')">❌ Fechar Jogo</button>
+            </div>
+
+            <!-- Container do Jogo 2 -->
+            <div id="jogoContainer2" class="container-jogo glass-section">
+                <iframe src="https://scratch.mit.edu/projects/1240580507/embed" allowtransparency="true" width="100%" height="402" frameborder="0" scrolling="no" allowfullscreen class="iframe-jogo"></iframe>
+                <br>
+                <button class="btn-modern btn-secondary mt-3" onclick="fecharJogo('jogoContainer2')">❌ Fechar Jogo</button>
+            </div>
+        </div>
+
+        <!-- Seção de Aprendizado -->
+        <section class="glass-section fade-in-up">
+            <h2 class="section-title">O Que Estes Jogos Ensinaram?</h2>
+            <div class="content-text">
+                <p>Através dos <strong>"Mini-Games"</strong>, os alunos aprendem conceitos fundamentais de programação como <strong>variáveis, loops, condicionais e eventos</strong>. 
+                Cada clique no fantasma representa uma ação no código, mostrando na prática como a lógica de programação funciona de forma <strong>visual e interativa</strong>.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Script para controle dos jogos -->
+    <script>
+        function abrirJogo(containerId) {
+            // Fechar todos os containers primeiro
+            document.querySelectorAll('.container-jogo').forEach(container => {
+                container.style.display = 'none';
+            });
+            // Abrir o container específico
+            document.getElementById(containerId).style.display = 'block';
+        }
+
+        function fecharJogo(containerId) {
+            document.getElementById(containerId).style.display = 'none';
+        }
+
+        // Inicializar com todos os containers fechados
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.container-jogo').forEach(container => {
+                container.style.display = 'none';
+            });
+        });
+    </script>
+
+      <!-- Scripts -->
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+       
+      <!-- Scripts interativos -->
+       <script src="/js/gatinho.js"></script>
+       <script src="/js/chuvinha.js"></script>
+       <script src="/js/tema.js"></script>
+
+    <!-- Footer -->
+    <footer class="footer-glass text-center">
+        <p>&copy; 2025 Projeto de Extensão. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

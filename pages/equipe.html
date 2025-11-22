@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa Equipe - Capacitação em Tecnologia</title>
+    
+    <!-- CSS otimizado -->
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+   <!-- SCRIPT CRÍTICO no head para evitar piscada -->
+    <script>
+        // Aplica o tema IMEDIATAMENTE
+        (function() {
+            const temaSalvo = localStorage.getItem('tema-site') || 'claro';
+            document.documentElement.classList.add(temaSalvo === 'escuro' ? 'dark-theme' : 'light-theme');
+            
+            // Marca que o tema foi carregado
+            setTimeout(() => {
+                document.documentElement.classList.add('theme-loaded');
+            }, 100);
+        })();
+    </script>
+
+</head>
+<body>
+    
+    <!-- Header com navbar profissional -->
+    <header>
+
+        <!-- Navbar moderna -->
+        <nav class="navbar navbar-expand-lg navbar-glass">
+            <div class="container-fluid">
+                <a class="navbar-brand text-gradient" href="/index.html">
+                    Capacitação em Tecnologia
+                </a>
+
+                <button class="navbar-toggler border-glass" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="text-gradient">▼</span>
+                </button>
+
+                <!-- Menu de navegação -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/index.html">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/sobre.html">Sobre</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/pages/equipe.html">Equipe</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/metodologia.html">Metodologia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/resultados.html">Resultados</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/games.html">Games</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/quiz.html">Quiz</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/contato.html">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <!-- Hero Section -->
+        <section class="hero-section glass-section fade-in-up text-center">
+            <h1 class="section-title">👥Nossa Equipe</h1>
+            <p class="section-subtitle">Conheça os talentosos desenvolvedores por trás deste projeto</p>
+        </section>
+        
+        <!-- Grid de Membros -->
+        <section class="glass-section fade-in-up">
+            <div class="responsive-grid">
+                <!-- Carla -->
+                <div class="glass-card interactive-element">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="foto-membro">
+                            <img src="../img/ferat.jpeg" alt="Carla Viana da Silva" class="rounded-circle">
+                        </div>
+                        <div class="info-membro">
+                            <h3>Carla Viana da Silva</h3>
+                            <p class="matricula">0335341</p>
+                            <p class="curso">Análise Desenvolvimento de Sistemas - 2° período</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Duílio -->
+                <div class="glass-card interactive-element">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="foto-membro">
+                            <img src="../img/dud.jpeg" alt="Duílio Gabriel Cardoso da Cunha" class="rounded-circle">
+                        </div>
+                        <div class="info-membro">
+                            <h3>Duílio Gabriel Cardoso da Cunha</h3>
+                            <p class="matricula">03355904</p>
+                            <p class="curso">Análise e Desenvolvimento de Sistemas - 2° período</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jonas -->
+                <div class="glass-card interactive-element">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="foto-membro">
+                            <img src="../img/jon.jpeg" alt="Jonas do Nascimento Cavalcante" class="rounded-circle">
+                        </div>
+                        <div class="info-membro">
+                            <h3>Jonas do Nascimento Cavalcante</h3>
+                            <p class="matricula">03352849</p>
+                            <p class="curso">Análise e Desenvolvimento de Sistemas - 2° período</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lucas -->
+                <div class="glass-card interactive-element">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="foto-membro">
+                            <img src="../img/luguinha.jpeg" alt="Lucas Vinicius Gomes Araujo" class="rounded-circle">
+                        </div>
+                        <div class="info-membro">
+                            <h3>Lucas Vinicius Gomes Araujo</h3>
+                            <p class="matricula">03352805</p>
+                            <p class="curso">Análise e Desenvolvimento de Sistemas - 2° período</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Natália -->
+                <div class="glass-card interactive-element">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="foto-membro">
+                            <img src="../img/pão.jpeg" alt="Natália Pinheiro Leão" class="rounded-circle">
+                        </div>
+                        <div class="info-membro">
+                            <h3>Natália Pinheiro Leão</h3>
+                            <p class="matricula">03356881</p>
+                            <p class="curso">Análise e Desenvolvimento de Sistemas - 2° período</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ranay -->
+                <div class="glass-card interactive-element">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="foto-membro">
+                            <img src="../img/ranay.jpeg" alt="Ranay Oliveira Lima" class="rounded-circle">
+                        </div>
+                        <div class="info-membro">
+                            <h3>Ranay Oliveira Lima</h3>
+                            <p class="matricula">03359426</p>
+                            <p class="curso">Análise e Desenvolvimento de Sistemas - 2° período</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Viviane -->
+                <div class="glass-card interactive-element">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="foto-membro">
+                            <img src="../img/vivi.jpeg" alt="Viviane Rodrigues de Aguiar" class="rounded-circle">
+                        </div>
+                        <div class="info-membro">
+                            <h3>Viviane Rodrigues de Aguiar</h3>
+                            <p class="matricula">03352812</p>
+                            <p class="curso">Análise e Desenvolvimento de Sistemas - 2° período</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vitória -->
+                <div class="glass-card interactive-element">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="foto-membro">
+                            <img src="../img/vitoria.jpeg" alt="Vitória Regina Oliveira Passos" class="rounded-circle">
+                        </div>
+                        <div class="info-membro">
+                            <h3>Vitória Regina Oliveira Passos</h3>
+                            <p class="matricula">03359801</p>
+                            <p class="curso">Análise e Desenvolvimento de Sistemas - 2° período</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-glass text-center">
+        <p>&copy; 2025 Projeto de Extensão. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Scripts interativos -->
+    <script src="/js/gatinho.js"></script>
+    <script src="/js/chuvinha.js"></script>
+     <script src="/js/tema.js"></script>
+
+</body>
+</html>

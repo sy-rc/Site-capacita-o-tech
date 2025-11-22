@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre o Projeto - Capacitação em Tecnologia</title>
+    
+    <!-- CSS otimizado -->
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- SCRIPT CRÍTICO no head para evitar piscada -->
+    <script>
+        // Aplica o tema IMEDIATAMENTE
+        (function() {
+            const temaSalvo = localStorage.getItem('tema-site') || 'claro';
+            document.documentElement.classList.add(temaSalvo === 'escuro' ? 'dark-theme' : 'light-theme');
+            
+            // Marca que o tema foi carregado
+            setTimeout(() => {
+                document.documentElement.classList.add('theme-loaded');
+            }, 100);
+        })();
+    </script>
+   
+</head>
+<body>
+    <!-- Header com navbar profissional -->
+    <header>
+
+        <!-- Navbar moderna -->
+        <nav class="navbar navbar-expand-lg navbar-glass">
+            <div class="container-fluid">
+                <a class="navbar-brand text-gradient" href="/index.html">
+                    Capacitação em Tecnologia
+                </a>
+
+                <button class="navbar-toggler border-glass" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="text-gradient">▼</span>
+                </button>
+
+                <!-- Menu de navegação -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/index.html">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/pages/sobre.html">Sobre</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/equipe.html">Equipe</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/metodologia.html">Metodologia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/resultados.html">Resultados</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/games.html">Games</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/quiz.html">Quiz</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/pages/contato.html">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="main-container">
+        <!-- Hero Section -->
+        <section class="hero-section glass-section fade-in-up">
+            <h1 class="section-title">📖Sobre o Projeto</h1>
+            <p class="section-subtitle">Conheça nossa missão, objetivos e o público que queremos impactar</p>
+        </section>
+
+        <!-- Público Alvo -->
+        <section class="glass-section fade-in-up">
+            <h2 class="section-title">Público Alvo</h2>
+            <div class="content-text">
+                <p>A escola escolhida pelo grupo foi a <strong>Escola Estadual Cacilda Braule Pinto</strong>, situada na cidade de Manaus, no estado do Amazonas.</p>
+                
+                <div class="responsive-grid mt-4">
+                    <div class="glass-card">
+                        <h3>📍 Localização</h3>
+                        <p>Rua São Pedro, n 548, bairro Coroado<br>
+                        CEP: 69080-500<br>
+                        Zona: Urbana, zona Leste da cidade</p>
+                    </div>
+                    
+                    <div class="glass-card">
+                        <h3>🎓 Perfil da Escola</h3>
+                        <p>A unidade escolar onde o projeto foi implementado é uma instituição pública que atende majoritariamente alunos de classes socioeconômicas menos favorecidas, oferecendo Ensino Fundamental (anos finais). Recentemente, a escola adotou o modelo de <strong>tempo integral</strong>, expandindo sua jornada pedagógica e o tempo de permanência dos estudantes no ambiente escolar.</p>
+                    </div>
+                    
+                    <div class="glass-card">
+                        <h3>🏫 Infraestrutura</h3>
+                        <p>A infraestrutura disponível, composta por ambientes fundamentais como biblioteca e quadra, é mantida de forma organizada, porém carece de recursos tecnológicos e laboratoriais. Esta realidade foi um fator determinante para o desenho metodológico do projeto, que priorizou soluções de baixo custo e alta criatividade, alinhando-se às condições reais da unidade de ensino.</p>
+                    </div>
+                </div>
+                
+                <p class="mt-4">O projeto visa atingir estudantes do <strong>Ensino Fundamental</strong>, faixa etária em que os alunos estão formando sua identidade e onde começam a definir seus interesses profissionais e buscam oportunidades de aprendizado.</p>
+            </div>
+        </section>
+
+        <!-- Missão e Objetivos -->
+        <section class="glass-section fade-in-up">
+            <h2 class="section-title">Missão e Objetivos</h2>
+            
+            <div class="glass-card mb-4">
+                <h3>🎯 Missão do Projeto</h3>
+                <p>Democratizar o acesso ao conhecimento digital e despertar o potencial criativo de jovens do Ensino Fundamental através de uma imersão prática no Scratch, transformando conceitos abstratos de programação em experiências visuais, criativas e acessíveis que constroem bases sólidas para o futuro digital.</p>
+            </div>
+            
+            <h3 class="mt-4">Objetivos Específicos</h3>
+            <div class="responsive-grid">
+                <div class="glass-card">
+                    <h4>🔧 Fundamentar com Prática</h4>
+                    <p>Introduzir lógica de programação através de exercícios interativos que transformam conceitos abstratos em experiências tangíveis e divertidas.</p>
+                </div>
+                
+                <div class="glass-card">
+                    <h4>🌐 Ecossistema de Aprendizado</h4>
+                    <p>Disponibilizar links de plataformas e sites acessíveis (Scratch, Coddy.tech, EdClub, YouTube) para aprendizado contínuo.</p>
+                </div>
+                
+                <div class="glass-card">
+                    <h4>💡 Aprender Criando</h4>
+                    <p>Estimular a criatividade desenvolvendo mini-games, animações e histórias interativas onde cada bloco encaixado é uma vitória no aprendizado da lógica de programação.</p>
+                </div>
+                
+                <div class="glass-card">
+                    <h4>🚀 Desenvolver Confiança</h4>
+                    <p>Cultivar a confiança no manuseio de ferramentas digitais, demonstrar que programar pode ser divertido e acessível com resultados visíveis, mostrar que a tecnologia é um campo repleto de possibilidades.</p>
+                </div>
+                
+                <div class="glass-card">
+                    <h4>🎓 Descobrir Profissões Tech</h4>
+                    <p>Conectar a diversão de programar no Scratch com carreiras reais em tecnologia - como desenvolvedor de games, criador de apps, especialistas em robótica e muitas outras áreas incríveis.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- O Que Os Jovens Vão Criar -->
+        <section class="glass-section fade-in-up">
+            <h2 class="section-title">O Que Os Jovens Podem Criar?</h2>
+            <div class="responsive-grid">
+                <div class="glass-card text-center">
+                    <h3>🎬 Animações</h3>
+                    <p>Animações simples com personagens personalizados</p>
+                </div>
+                
+                <div class="glass-card text-center">
+                    <h3>🎮 Jogos Interativos</h3>
+                    <p>Jogos como "Pegue a Maçã" ou "Labirinto"</p>
+                </div>
+                
+                <div class="glass-card text-center">
+                    <h3>📖 Histórias</h3>
+                    <p>Histórias com múltiplas cenas e diálogos</p>
+                </div>
+                
+                <div class="glass-card text-center">
+                    <h3>⌨️ Projetos Interativos</h3>
+                    <p>Projetos que respondem a comandos do teclado</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problemáticas -->
+        <section class="glass-section fade-in-up">
+            <h2 class="section-title">Desafios Enfrentados</h2>
+            <div class="responsive-grid">
+                <div class="glass-card">
+                    <h4>💻 Infraestrutura</h4>
+                    <p>Falta de infraestrutura tecnológica adequada</p>
+                </div>
+                
+                <div class="glass-card">
+                    <h4>📡 Conectividade</h4>
+                    <p>Baixa conectividade e acesso à internet</p>
+                </div>
+                
+                <div class="glass-card">
+                    <h4>👨‍🏫 Formação</h4>
+                    <p>Formação insuficiente de professores para lidar com metodologias digitais</p>
+                </div>
+                
+                <div class="glass-card">
+                    <h4>🔄 Práticas Inovadoras</h4>
+                    <p>Escassez de práticas pedagógicas inovadoras que utilizem recursos tecnológicos de forma significativa</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Script Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+   
+    <!--Scripts interativos-->
+    <script src="/js/gatinho.js"></script>
+    <script src="/js/chuvinha.js"></script>
+    <script src="/js/tema.js"></script>
+
+
+    <!-- Footer -->
+    <footer class="footer-glass text-center">
+        <p>&copy; 2025 Projeto de Extensão. Todos os direitos reservados.</p>
+    </footer>
+    
+</body>
+</html>
